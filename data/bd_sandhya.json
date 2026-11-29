@@ -8,27 +8,27 @@
     ],
     [
       "অরুণোদয় কাল",
-      "ভোর ৪:৫০",
-      "ভোর ৬:২৬"
+      "ভোর ৪:৫১",
+      "ভোর ৬:২৭"
     ],
     [
       "ব্রহ্ম মুহূর্ত",
-      "ভোর ৫:৩৮",
-      "ভোর ৬:০২"
+      "ভোর ৫:৩৯",
+      "ভোর ৬:০৩"
     ],
     [
       "প্রাতঃ সন্ধ্যা",
-      "ভোর ৬:০২",
-      "ভোর ৬:৫০"
+      "ভোর ৬:০৩",
+      "ভোর ৬:৫১"
     ],
     [
       "সূর্যোদয় ও সূর্যাস্ত",
-      "ভোর ৬:২৬",
+      "ভোর ৬:২৭",
       "বিকাল ৫:০৬"
     ],
     [
       "প্রাতঃকাল",
-      "ভোর ৬:২৬",
+      "ভোর ৬:২৭",
       "সকাল ৮:৩৪"
     ],
     [
@@ -44,7 +44,7 @@
     [
       "অভিজিৎ মুহূর্ত",
       "সকাল ১১:২৫",
-      "দুপুর ১২:০৭"
+      "দুপুর ১২:০৮"
     ],
     [
       "মধ্যাহ্ন সন্ধ্যা",
@@ -59,7 +59,7 @@
     [
       "বিজয় মুহূর্ত",
       "দুপুর ১:৩৩",
-      "দুপুর ২:১৫"
+      "দুপুর ২:১৬"
     ],
     [
       "সায়াহ্ন কাল",
@@ -90,13 +90,13 @@
   "meta": {
     "region": "bangladesh",
     "screen": "sandhya",
-    "checkedOn": "2026-11-29",
-    "contentHash": "ad3fd9ff159bae07c76f39dfec1f5eb67520b33d079fc0369f0198fa17df29d5",
+    "checkedOn": "2026-11-30",
+    "contentHash": "6a948c3c176785a179b1c385e5f435fbf51eb0ec17cd672434a709dcb054e7db",
     "previousContentHash": "ad3fd9ff159bae07c76f39dfec1f5eb67520b33d079fc0369f0198fa17df29d5",
     "previousCheckedOn": "2026-11-29",
-    "contentLastChangedOn": "2026-11-29",
+    "contentLastChangedOn": "2026-11-30",
     "isUpdatedForToday": true,
-    "isSameAsPreviousSnapshot": true,
+    "isSameAsPreviousSnapshot": false,
     "isSameAsPreviousDay": false
   }
 }
