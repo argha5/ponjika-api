@@ -26,11 +26,11 @@
     "screen": "home",
     "checkedOn": "2026-11-30",
     "contentHash": "93b7a468b3dca957ebd3b67e9efb4d65968498ba1e8c015034d6dd3c776fc7ec",
-    "previousContentHash": "625af94af64b3d6dd884ec828643e7c601678a0d7440d07682f39f2fa4c80a76",
-    "previousCheckedOn": "2026-11-29",
+    "previousContentHash": "93b7a468b3dca957ebd3b67e9efb4d65968498ba1e8c015034d6dd3c776fc7ec",
+    "previousCheckedOn": "2026-11-30",
     "contentLastChangedOn": "2026-11-30",
     "isUpdatedForToday": true,
-    "isSameAsPreviousSnapshot": false,
+    "isSameAsPreviousSnapshot": true,
     "isSameAsPreviousDay": false
   }
 }

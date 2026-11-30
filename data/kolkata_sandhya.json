@@ -93,10 +93,10 @@
     "checkedOn": "2026-11-30",
     "contentHash": "3933b1090e188e63a9c9be4f47a58cbea238ad857b9979367082081ea9b6813c",
     "previousContentHash": "3933b1090e188e63a9c9be4f47a58cbea238ad857b9979367082081ea9b6813c",
-    "previousCheckedOn": "2026-11-29",
+    "previousCheckedOn": "2026-11-30",
     "contentLastChangedOn": "2026-11-29",
     "isUpdatedForToday": false,
     "isSameAsPreviousSnapshot": true,
-    "isSameAsPreviousDay": true
+    "isSameAsPreviousDay": false
   }
 }
