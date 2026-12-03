@@ -29,11 +29,11 @@
     [
       "প্রাতঃকাল",
       "ভোর ৬:০৪",
-      "সকাল ৮:১২"
+      "সকাল ৮:১৩"
     ],
     [
       "সঙ্গব কাল",
-      "সকাল ৮:১২",
+      "সকাল ৮:১৩",
       "সকাল ১০:২১"
     ],
     [
@@ -48,8 +48,8 @@
     ],
     [
       "মধ্যাহ্ন সন্ধ্যা",
-      "সকাল ১১:০১",
-      "সকাল ১১:৪৯"
+      "সকাল ১১:০২",
+      "সকাল ১১:৫০"
     ],
     [
       "অপরাহ্ণ কাল",
@@ -58,7 +58,7 @@
     ],
     [
       "বিজয় মুহূর্ত",
-      "দুপুর ১:১২",
+      "দুপুর ১:১৩",
       "দুপুর ১:৫৫"
     ],
     [
@@ -84,17 +84,17 @@
     [
       "নিশীথ কাল",
       "রাত্র ১০:৫৯",
-      "রাত্র ১১:৫২"
+      "রাত্র ১১:৫৩"
     ]
   ],
   "meta": {
     "region": "kolkata",
     "screen": "sandhya",
-    "checkedOn": "2026-12-02",
-    "contentHash": "4f0c12b9c2975ad2483181c2d72df34458e2a4c930710f18bd95dba2bf0eacb2",
-    "previousContentHash": "ba81a8e77e2d550bbe115812c863ef8344241c07f71a9780ca6f220cecc0b9dd",
-    "previousCheckedOn": "2026-12-01",
-    "contentLastChangedOn": "2026-12-02",
+    "checkedOn": "2026-12-03",
+    "contentHash": "c89c8c370fa36f6219c0da54a84fb99c33d7e94cc2c980bdb47fa65ea39335d7",
+    "previousContentHash": "4f0c12b9c2975ad2483181c2d72df34458e2a4c930710f18bd95dba2bf0eacb2",
+    "previousCheckedOn": "2026-12-02",
+    "contentLastChangedOn": "2026-12-03",
     "isUpdatedForToday": true,
     "isSameAsPreviousSnapshot": false,
     "isSameAsPreviousDay": false
