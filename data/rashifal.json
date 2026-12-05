@@ -198,11 +198,11 @@
     "screen": "rashifal",
     "checkedOn": "2026-12-05",
     "contentHash": "f167ad1ca46eff31f3f08f944cdec79ea92127aa0b8c0c26234cab33eddcb36b",
-    "previousContentHash": "bf64d65c76282a2bd378034237fbe956395e060ed0bd3e8fde8f5b7aaa77c2c3",
-    "previousCheckedOn": "2026-12-04",
+    "previousContentHash": "f167ad1ca46eff31f3f08f944cdec79ea92127aa0b8c0c26234cab33eddcb36b",
+    "previousCheckedOn": "2026-12-05",
     "contentLastChangedOn": "2026-12-05",
     "isUpdatedForToday": true,
-    "isSameAsPreviousSnapshot": false,
+    "isSameAsPreviousSnapshot": true,
     "isSameAsPreviousDay": false
   }
 }
