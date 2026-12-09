@@ -43,7 +43,7 @@
     ],
     [
       "অভিজিৎ মুহূর্ত",
-      "সকাল ১১:০৬",
+      "সকাল ১১:০৭",
       "সকাল ১১:৪৯"
     ],
     [
@@ -58,7 +58,7 @@
     ],
     [
       "বিজয় মুহূর্ত",
-      "দুপুর ১:১৪",
+      "দুপুর ১:১৫",
       "দুপুর ১:৫৭"
     ],
     [
@@ -79,24 +79,24 @@
     [
       "প্রদোষ কাল",
       "বিকাল ৪:৪৮",
-      "বিকাল ৬:৩৪"
+      "বিকাল ৬:৩৫"
     ],
     [
       "নিশীথ কাল",
-      "রাত্র ১১:০১",
+      "রাত্র ১১:০২",
       "রাত্র ১১:৫৫"
     ]
   ],
   "meta": {
     "region": "kolkata",
     "screen": "sandhya",
-    "checkedOn": "2026-12-08",
-    "contentHash": "3745c2927d4c02f28c1cd99e4d328b94e47d31efceb91031ea390fd40d1468ee",
+    "checkedOn": "2026-12-09",
+    "contentHash": "27696469bc9e53fed8e4fbbc30be5e350c0b581e7f94351e3760811e21ce8cef",
     "previousContentHash": "3745c2927d4c02f28c1cd99e4d328b94e47d31efceb91031ea390fd40d1468ee",
     "previousCheckedOn": "2026-12-08",
-    "contentLastChangedOn": "2026-12-08",
+    "contentLastChangedOn": "2026-12-09",
     "isUpdatedForToday": true,
-    "isSameAsPreviousSnapshot": true,
+    "isSameAsPreviousSnapshot": false,
     "isSameAsPreviousDay": false
   }
 }
