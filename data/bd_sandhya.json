@@ -29,17 +29,17 @@
     [
       "প্রাতঃকাল",
       "ভোর ৬:৩৮",
-      "সকাল ৮:৪৪"
+      "সকাল ৮:৪৫"
     ],
     [
       "সঙ্গব কাল",
-      "সকাল ৮:৪৪",
+      "সকাল ৮:৪৫",
       "সকাল ১০:৫১"
     ],
     [
       "মধ্যাহ্ন কাল",
       "সকাল ১০:৫১",
-      "দুপুর ১২:৫৭"
+      "দুপুর ১২:৫৮"
     ],
     [
       "অভিজিৎ মুহূর্ত",
@@ -53,17 +53,17 @@
     ],
     [
       "অপরাহ্ণ কাল",
-      "দুপুর ১২:৫৭",
-      "দুপুর ৩:০৩"
+      "দুপুর ১২:৫৮",
+      "দুপুর ৩:০৪"
     ],
     [
       "বিজয় মুহূর্ত",
-      "দুপুর ১:৩৯",
-      "দুপুর ২:২১"
+      "দুপুর ১:৪০",
+      "দুপুর ২:২২"
     ],
     [
       "সায়াহ্ন কাল",
-      "দুপুর ৩:০৩",
+      "দুপুর ৩:০৪",
       "বিকাল ৫:১০"
     ],
     [
@@ -83,20 +83,20 @@
     ],
     [
       "নিশীথ কাল",
-      "রাত্র ১১:২৭",
-      "নিশা ১২:২১"
+      "রাত্র ১১:২৮",
+      "নিশা ১২:২২"
     ]
   ],
   "meta": {
     "region": "bangladesh",
     "screen": "sandhya",
-    "checkedOn": "2026-12-17",
-    "contentHash": "fdae0a324982efc607ea61e5841a9ed9ab31c5f2ab698b72b3f8f958d25fb8b5",
+    "checkedOn": "2026-12-18",
+    "contentHash": "fc4df812b900abdf0b86866c92da9ba1682dc4dfe2b282bcd630fe9e3dc5073a",
     "previousContentHash": "fdae0a324982efc607ea61e5841a9ed9ab31c5f2ab698b72b3f8f958d25fb8b5",
     "previousCheckedOn": "2026-12-17",
-    "contentLastChangedOn": "2026-12-17",
+    "contentLastChangedOn": "2026-12-18",
     "isUpdatedForToday": true,
-    "isSameAsPreviousSnapshot": true,
+    "isSameAsPreviousSnapshot": false,
     "isSameAsPreviousDay": false
   }
 }
