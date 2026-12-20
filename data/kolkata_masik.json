@@ -76,10 +76,10 @@
     "checkedOn": "2026-12-21",
     "contentHash": "74eccba852a28ece3dda0df28e9041511fed87de17ade0c7753b6cf8821c007e",
     "previousContentHash": "74eccba852a28ece3dda0df28e9041511fed87de17ade0c7753b6cf8821c007e",
-    "previousCheckedOn": "2026-12-20",
+    "previousCheckedOn": "2026-12-21",
     "contentLastChangedOn": "2026-12-17",
     "isUpdatedForToday": false,
     "isSameAsPreviousSnapshot": true,
-    "isSameAsPreviousDay": true
+    "isSameAsPreviousDay": false
   }
 }
