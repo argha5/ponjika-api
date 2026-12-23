@@ -73,13 +73,13 @@
   "meta": {
     "region": "kolkata",
     "screen": "masik",
-    "checkedOn": "2026-12-23",
+    "checkedOn": "2026-12-24",
     "contentHash": "74eccba852a28ece3dda0df28e9041511fed87de17ade0c7753b6cf8821c007e",
     "previousContentHash": "74eccba852a28ece3dda0df28e9041511fed87de17ade0c7753b6cf8821c007e",
     "previousCheckedOn": "2026-12-23",
     "contentLastChangedOn": "2026-12-17",
     "isUpdatedForToday": false,
     "isSameAsPreviousSnapshot": true,
-    "isSameAsPreviousDay": false
+    "isSameAsPreviousDay": true
   }
 }
