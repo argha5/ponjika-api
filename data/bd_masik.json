@@ -73,13 +73,13 @@
   "meta": {
     "region": "bangladesh",
     "screen": "masik",
-    "checkedOn": "2026-12-25",
+    "checkedOn": "2026-12-26",
     "contentHash": "64308a50de713942df0866d26531719697697993d49e4db69171571fbcaf2af2",
     "previousContentHash": "64308a50de713942df0866d26531719697697993d49e4db69171571fbcaf2af2",
     "previousCheckedOn": "2026-12-25",
     "contentLastChangedOn": "2026-12-17",
     "isUpdatedForToday": false,
     "isSameAsPreviousSnapshot": true,
-    "isSameAsPreviousDay": false
+    "isSameAsPreviousDay": true
   }
 }
