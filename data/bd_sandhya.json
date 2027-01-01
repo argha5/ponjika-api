@@ -92,11 +92,11 @@
     "screen": "sandhya",
     "checkedOn": "2027-01-02",
     "contentHash": "0044b2200fd986d81da4e244badf686372d160d3ef3903c327bc893a3cc8ff21",
-    "previousContentHash": "017db547fa7443901d650b828c3c4b9bf70cbabeb45eb268bb0a7d0b74d4423b",
-    "previousCheckedOn": "2027-01-01",
+    "previousContentHash": "0044b2200fd986d81da4e244badf686372d160d3ef3903c327bc893a3cc8ff21",
+    "previousCheckedOn": "2027-01-02",
     "contentLastChangedOn": "2027-01-02",
     "isUpdatedForToday": true,
-    "isSameAsPreviousSnapshot": false,
+    "isSameAsPreviousSnapshot": true,
     "isSameAsPreviousDay": false
   }
 }
